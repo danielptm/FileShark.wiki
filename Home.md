@@ -1,5 +1,3 @@
-![https://s3.eu-central-1.amazonaws.com/globatiimages/splash/Logo_and_Name.png](https://s3.eu-central-1.amazonaws.com/globatiimages/splash/Logo_and_Name.png)
-
 # What is FileShark! ?
 
 A generic tool that aids with doing file mapping of csv files.
